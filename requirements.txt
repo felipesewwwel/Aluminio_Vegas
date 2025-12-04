@@ -1,0 +1,8 @@
+Django>=5.0,<6.0
+djangorestframework
+psycopg2-binary
+dj-database-url
+gunicorn
+whitenoise
+python-dotenv
+django-cors-headers
